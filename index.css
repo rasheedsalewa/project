@@ -1,0 +1,211 @@
+body{
+    background-color: black
+}
+/* FIRST PAGE */
+.unlimited{
+    text-align: center;
+    background-image: url(netflix-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-height: 80vh;
+    
+}
+.inner{
+    background: rgba(0, 0, 0, 0.801);
+    height: 100%;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+.navbar ul{
+    display: flex;
+    gap: 10px;
+}
+.navbar a {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.sign-in{
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+}
+.netflix{
+color: red;
+font-size: 50px;
+    
+}
+/* UNLIMITED style */
+.hero{
+    text-align: center;
+    margin-top: 100px;
+    margin-inline: auto;
+    color: white;
+    /* width: 500px; */
+}
+.hero h2{
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+}
+.hero p{
+    color: white;
+    font-size: 20px;
+}
+.email-box{
+    margin-top: 20px;
+}
+.email-box input{
+    width: 450px;
+    padding: 10px;
+    background-color: transparent;
+
+}
+input::placeholder{
+    color: white;
+}
+.butt{
+    padding:10px 20px;
+    background: red;
+    /* border: none; */
+    color: white;
+    /* font-weight: 600;
+    font-size: 20px; */
+    /* border-radius: 5px; */
+    margin-bottom: 60px;
+}
+/* SECOND PAGE */
+.net{
+    background: black;
+    width:80%;
+    margin: 0px auto;
+    box-sizing: border-box;
+}
+.pic{
+    /* background: black; */
+    padding: 50px 0px ;
+}
+h3{
+    color: white;
+}
+.pictures{
+    width: 100%;
+    display: flex;
+    overflow-x:auto;
+    gap: 10px;
+    scrollbar-width: none;
+}
+.pictures img{
+width: 18opx;
+border-radius: 15px;
+}
+/* THIRD PAGE */
+.reasons{
+    /* margin-top: 60px;
+    display: flex; */
+    /* flex-direction: row; */
+    /* margin-left: auto;
+    margin-right: auto; */
+}
+.reasons h3{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.reasons-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+.one{
+    background: rgba(50, 10, 72, 0.712);
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.one h2{
+    margin-bottom: 10px;
+    color: rgb(255, 255, 255);
+}
+.one p{
+    font-size: 14px;
+    color: #ccc;
+}
+.one img{
+    float: right;
+    width: 30px ;
+    height: 30px;
+}
+/* Fourth page */
+.dad{
+    width: 100%;
+    margin: auto;
+    padding: 50px 0px;
+}
+.dad h1{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.mum{
+    background: #303030;
+    margin: 10px 0;
+}
+.question{
+    color:white;
+    font-size: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.question span{
+    font-size: 30px;
+}
+/* FIFTH PAGE */
+.surname{
+    text-align: center;
+}
+.surname p{
+    color: white;
+}
+
+@media screen and (max-width: 768px){
+    .unlimited{
+        max-height: 100vh;
+    }
+    .netflix{
+        color: red;
+        font-size: 30px;
+        
+    }
+    .email-box input{
+        width: 80%;
+    }
+    .net{
+        width: 100%;
+        padding: 0px 20px;
+    }
+    .reasons-box{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .one{
+        width: 100%;
+    }
+}
